@@ -1,0 +1,5 @@
+{
+  "name": "VibeCast - Dating Photo AI",
+  "description": "A Netflix-style AI generator for dating profile photos, powered by Gemini and Supabase.",
+  "requestFramePermissions": []
+}
